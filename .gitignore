@@ -1,0 +1,36 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+/build/
+
+# logs
+*.log
+build.log
+build-error.txt
+
+# environment files
+.env
+.env.local
+.env.development
+.env.production
+
+# typescript
+*.tsbuildinfo
+
+# system
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+
+# kiro specs
+.kiro/
+
+# cache
+.cache/
+.tmp/
+coverage/
